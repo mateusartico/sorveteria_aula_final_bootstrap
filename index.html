@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Gelato Azul - Sorveteria</title>
+    <link rel="shortcut icon" href="icon/Ice_Cream_44348.ico" type="image/x-icon" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    
+    <nav class="navbar navbar-expand-lg fixed-top bg-primary-color" id="navbar">
+      <div class="container py-3">
+        <a class="navbar-brand" href="#">
+          <img src="icon/Ice_Cream_44348.ico" alt="Logo">
+          <span>Gelato Azul</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbar-items"
+          aria-controls="navbar-items"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="bi bi-list"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-items">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Sabores</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Produtos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contato</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container" id="slider-container">
+      <div id="slider" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#slider"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#slider"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#slider"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="carousel-bg bg-gradient-1"></div>
+            <div class="carousel-caption">
+              <h5>Sabores Artesanais</h5>
+              <a href="#" class="btn btn-ice">Experimente</a>
+            </div>
+          </div>
+  
+          <div class="carousel-item">
+            <div class="carousel-bg bg-gradient-2"></div>
+            <div class="carousel-caption">
+              <h5>Gelatos Premium</h5>
+              <a href="#" class="btn btn-ice">Experimente</a>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="carousel-bg bg-gradient-3"></div>
+            <div class="carousel-caption">
+              <h5>Sorvetes Especiais</h5>
+              <a href="#" class="btn btn-ice">Experimente</a>
+            </div>
+          </div>
+        </div>
+
+
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#slider"
+          data-bs-slide="prev"
+        >
+          <i class="bi bi-arrow-left-circle"></i>
+          <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#slider"
+          data-bs-slide="next"
+        >
+          <i class="bi bi-arrow-right-circle"></i>
+          <span class="visually-hidden">Next</span>
+        </button>
+
+
+      </div>
+
+      <div class="col-12 col-md-10 offset-md-1" id="mini-banners">
+        <div class="row">
+          <div class="col-12 col-md-4">
+            <div class="card text-center">
+              <i class="bi bi-award primary-color"></i>
+              <div class="card-body">
+                <h5 class="card-title primary-color">Qualidade Premium</h5>
+                <p class="card-text secondary-color">
+                  Ingredientes selecionados e receitas artesanais para o melhor sabor.
+                </p>
+                <a href="#" class="btn btn-ice">Saiba Mais</a>
+              </div>
+            </div>
+          </div>
+           <div class="col-12 col-md-4">
+            <div class="card text-center">
+              <i class="bi bi-thermometer-snow primary-color"></i>
+              <div class="card-body">
+                <h5 class="card-title primary-color">Sempre Fresquinho</h5>
+                <p class="card-text secondary-color">
+                  Produção diária garantindo sempre o sorvete mais fresco da cidade.
+                </p>
+                <a href="#" class="btn btn-ice">Saiba Mais</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card text-center">
+              <i class="bi bi-heart primary-color"></i>
+              <div class="card-body">
+                <h5 class="card-title primary-color">Feito com Amor</h5>
+                <p class="card-text secondary-color">
+                  Cada sorvete é preparado com carinho e dedicação da nossa família.
+                </p>
+                <a href="#" class="btn btn-ice">Saiba Mais</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container" id="featured-container">
+      <div class="col-12">
+        <h2 class="title primary-color">Sabores em Destaque</h2>
+        <p class="subtitle secondary-color">
+          Conheça nossos sabores mais populares e irresistíveis
+        </p>
+      </div>
+      <div class="col-12" id="featured-images">
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="flavor-card chocolate">
+              <div class="banner-content">
+                <p class="secondary-color">Clássico</p>
+                <h3>Chocolate Belga</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="flavor-card vanilla">
+              <div class="banner-content">
+                <p class="secondary-color">Tradicional</p>
+                <h3>Baunilha Premium</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="flavor-card strawberry">
+              <div class="banner-content">
+                <p class="secondary-color">Frutas</p>
+                <h3>Morango Natural</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="flavor-card mint">
+              <div class="banner-content">
+                <p class="secondary-color">Refrescante</p>
+                <h3>Menta Gelada</h3>
+              </div>
+            </div>
+          </div>
+           <div class="col-12 col-md-4">
+            <div class="flavor-card cookies">
+              <div class="banner-content">
+                <p class="secondary-color">Especial</p>
+                <h3>Cookies & Cream</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="flavor-card pistachio">
+              <div class="banner-content">
+                <p class="secondary-color">Gourmet</p>
+                <h3>Pistache Siciliano</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container" id="info-container">
+      <div class="col-12">
+        <h2 class="title primary-color">Nossa História</h2>
+        <p class="subtitle secondary-color">
+          Conheça a tradição e paixão por trás dos nossos sorvetes
+        </p>
+      </div>
+
+      <div class="col-12">
+        <div class="row">
+          <div class="col-12 col-md-5" id="info-banner">
+            <div class="info-image-placeholder"></div>
+          </div>
+          <div class="col-12 col-md-7 bg-secondary-color" id="info-content">
+            <div class="row">
+              <div class="col-12">
+                <h2 class="title">Tradição que faz a diferença:</h2>
+                <p class="subtitle secondary-color">
+                  Há mais de duas décadas criamos momentos especiais através dos nossos 
+                  sorvetes artesanais. Cada receita é cuidadosamente desenvolvida com 
+                  ingredientes selecionados e muito amor pela arte da sorveteria.
+                </p>
+              </div>
+              <div class="col-12" id="info-numbers">
+                <div class="row">
+                  <div class="col-4">
+                    <h3 class="primary-color">25</h3>
+                    <p class="secondary-color">Anos de tradição</p>
+                  </div>
+                  <div class="col-4">
+                    <h3 class="primary-color">50+</h3>
+                    <p class="secondary-color">Sabores únicos</p>
+                  </div>
+                  <div class="col-4">
+                    <h3 class="primary-color">1000+</h3>
+                    <p class="secondary-color">Clientes felizes</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12">
+                <a class="btn btn-ice">Conheça Mais</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="container-fluid py-3">
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <address>
+            <strong>Criado por Mateus Artico em 2026</strong><br>
+            Esse é meu primeiro projeto de teste usando o Bootstrap. Eu estou gostando e consigo entender o framework melhor que antes.
+          </address>
+        </div>
+        <div class="col-12 col-md-6">
+          Minhas redes socias
+            <div class="row social-media-links">
+              <div class="col-4">
+                <i class="bi bi-instagram"></i>
+              </div>
+              <div class="col-4">
+                <i class="bi bi-twitter"></i>
+              </div>
+              <div class="col-4">
+                <i class="bi bi-facebook"></i>
+              </div>
+            </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
